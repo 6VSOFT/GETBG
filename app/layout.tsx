@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     locale: "zh_CN",
     images: [
       {
-        url: "/get-boardgame-reference.png",
-        width: 656,
-        height: 457,
+        url: "/og.png",
+        width: 1200,
+        height: 630,
         alt: "GET BOARD GAME 桌游聚会预约",
       },
     ],
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "GET BOARD GAME｜把朋友叫齐，开一局。",
     description: "预约你的下一场桌游聚会。",
-    images: ["/get-boardgame-reference.png"],
+    images: ["/og.png"],
   },
   appleWebApp: {
     capable: true,

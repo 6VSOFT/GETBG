@@ -98,11 +98,13 @@ export default function Home() {
         </div>
 
         <div className="hero-art" aria-label="GET BOARDGAME 品牌与立体桌游组件">
-          <div className="hero-visual-frame">
-            <img
-              src="/get-boardgame-reference.png"
-              alt="GET BOARDGAME 品牌标志与桌游棋子"
-            />
+          <div className="css-brand-lockup" aria-hidden="true">
+            <strong>GET!</strong>
+            <span>BOARDGAME</span>
+            <i>◆</i>
+          </div>
+          <div className="board-platform" aria-hidden="true">
+            <i /><i /><i /><i /><i /><i />
           </div>
           <div className="iso-cube cube-one" aria-hidden="true"><i /><i /><i /></div>
           <div className="iso-cube cube-two" aria-hidden="true"><i /><i /><i /></div>
