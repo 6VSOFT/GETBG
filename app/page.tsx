@@ -53,8 +53,8 @@ export default function Home() {
             <i />
           </span>
           <span>
-            <strong>GET BOARD</strong>
-            <small>GAME CLUB</small>
+            <strong>GET!</strong>
+            <small>BOARDGAME</small>
           </span>
         </a>
         <div className="nav-links">
@@ -97,26 +97,19 @@ export default function Home() {
           </div>
         </div>
 
-        <div className="hero-art" aria-label="色彩鲜明的桌游组件组合">
-          <div className="burst burst-one" />
-          <div className="burst burst-two" />
-          <div className="card card-back">
-            <span>PLAY</span>
-            <b>YOUR<br />MOVE</b>
+        <div className="hero-art" aria-label="GET BOARDGAME 品牌与立体桌游组件">
+          <div className="hero-visual-frame">
+            <img
+              src="/get-boardgame-reference.png"
+              alt="GET BOARDGAME 品牌标志与桌游棋子"
+            />
           </div>
-          <div className="card card-front">
-            <div className="meeple" aria-hidden="true" />
-            <small>GOOD TIMES</small>
-            <strong>START<br />HERE</strong>
-            <div className="card-dots"><i /><i /><i /></div>
+          <div className="iso-cube cube-one" aria-hidden="true"><i /><i /><i /></div>
+          <div className="iso-cube cube-two" aria-hidden="true"><i /><i /><i /></div>
+          <div className="floating-die" aria-hidden="true">
+            <i /><i /><i /><i />
           </div>
-          <div className="die" aria-hidden="true">
-            <i /><i /><i /><i /><i />
-          </div>
-          <div className="token token-one">1</div>
-          <div className="token token-two">★</div>
-          <div className="spark spark-one">✦</div>
-          <div className="spark spark-two">✦</div>
+          <div className="floating-pawn" aria-hidden="true"><i /></div>
         </div>
       </section>
 
@@ -313,7 +306,7 @@ export default function Home() {
         <div className="shell footer-bottom">
           <a className="brand brand-light" href="#top">
             <span className="brand-mark"><i /><i /><i /></span>
-            <span><strong>GET BOARD</strong><small>GAME CLUB</small></span>
+            <span><strong>GET!</strong><small>BOARDGAME</small></span>
           </a>
           <p>桌游 · 朋友 · 好时光</p>
           <a href={FACEBOOK_URL} target="_blank" rel="noreferrer">Facebook ↗</a>

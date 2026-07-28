@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: "GET BOARD GAME｜预约你的下一场桌游聚会",
   description:
     "为桌游爱好者而设的预约体验。选择日期、人数与游戏偏好，轻松联系店家留位开玩。",
-  applicationName: "GET BOARD GAME",
+  applicationName: "GET! BOARDGAME",
   manifest: "/manifest.webmanifest",
   openGraph: {
     title: "GET BOARD GAME｜把朋友叫齐，开一局。",
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
     locale: "zh_CN",
     images: [
       {
-        url: "/og.png",
-        width: 1200,
-        height: 630,
+        url: "/get-boardgame-reference.png",
+        width: 656,
+        height: 457,
         alt: "GET BOARD GAME 桌游聚会预约",
       },
     ],
@@ -39,12 +39,12 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "GET BOARD GAME｜把朋友叫齐，开一局。",
     description: "预约你的下一场桌游聚会。",
-    images: ["/og.png"],
+    images: ["/get-boardgame-reference.png"],
   },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "GET BOARD",
+    title: "GET! BOARDGAME",
   },
   formatDetection: { telephone: false },
 };

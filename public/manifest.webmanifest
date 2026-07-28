@@ -1,6 +1,6 @@
 {
-  "name": "GET BOARD GAME",
-  "short_name": "GET BOARD",
+  "name": "GET! BOARDGAME",
+  "short_name": "GET!",
   "description": "预约你的下一场桌游聚会",
   "start_url": "/",
   "display": "standalone",
