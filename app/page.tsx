@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 
 const FACEBOOK_URL =
   "https://www.facebook.com/profile.php?id=61588438970128";
+const WHATSAPP_NUMBER = "601110768852";
 
 const timeSlots = ["14:00", "17:00", "20:00"];
 const interests = ["轻松派对", "策略烧脑", "阵营推理", "亲子同乐"];
@@ -25,11 +26,15 @@ export default function Home() {
 人数：${guests} 位
 偏好：${interest}
 称呼：${name || "未填写"}${notes ? `\n备注：${notes}` : ""}`;
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+    requestText,
+  )}`;
 
   function submitBooking(event: React.FormEvent) {
     event.preventDefault();
     setSubmitted(true);
     setCopied(false);
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     setTimeout(() => {
       document.getElementById("booking-result")?.scrollIntoView({
         behavior: "smooth",
@@ -188,8 +193,8 @@ export default function Home() {
           <p className="kicker">SAVE YOUR SEAT</p>
           <h2>下一局，<br /><em>等你上桌。</em></h2>
           <p>
-            送出预约需求后，把自动生成的信息复制并传给 Facebook
-            专页。店家确认后，座位就为你留好。
+            送出预约需求后，网站会自动打开 WhatsApp，并把完整预约信息传给店家。
+            店家确认后，座位就为你留好。
           </p>
           <div className="booking-note">
             <span>!</span>
@@ -270,7 +275,7 @@ export default function Home() {
             />
           </label>
           <button className="submit-button" type="submit">
-            生成预约信息 <span>→</span>
+            WhatsApp 发送预约 <span>→</span>
           </button>
         </form>
 
@@ -281,7 +286,7 @@ export default function Home() {
               <div>
                 <p className="kicker">STEP 2 / 2</p>
                 <h3>预约信息已准备好</h3>
-                <p>复制后前往 Facebook 专页传给店家，等待确认即可。</p>
+                <p>WhatsApp 已打开；发送信息后，等待店家确认即可。</p>
               </div>
             </div>
             <pre>{requestText}</pre>
@@ -289,8 +294,8 @@ export default function Home() {
               <button type="button" onClick={copyRequest}>
                 {copied ? "已复制 ✓" : "复制预约信息"}
               </button>
-              <a href={FACEBOOK_URL} target="_blank" rel="noreferrer">
-                前往 Facebook <span>↗</span>
+              <a href={whatsappUrl} target="_blank" rel="noreferrer">
+                再次打开 WhatsApp <span>↗</span>
               </a>
             </div>
           </div>
